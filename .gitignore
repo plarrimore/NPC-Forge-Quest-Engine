@@ -1,0 +1,11 @@
+.DS_Store
+Thumbs.db
+*.log
+postgres_data/
+.env
+backend/__pycache__/
+backend/**/*.pyc
+node_modules/
+**/node_modules/
+frontend/build/
+frontend/dist/
